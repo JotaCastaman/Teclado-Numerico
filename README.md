@@ -19,4 +19,4 @@ node teclado.js coração
 ## Autores
 
 - [João Carlos](https://github.com/Joao-Carlos778)
-- [João Vitor](https://github.com/JotaCastaman)
+- [Jota Castaman](https://github.com/JotaCastaman)
